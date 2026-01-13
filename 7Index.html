@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Toko Telegram</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {font-family:Arial;background:#0f172a;color:white;padding:20px}
+.card {background:#1e293b;padding:15px;border-radius:12px;margin-bottom:15px}
+button {
+  padding:12px;
+  width:100%;
+  border:none;
+  border-radius:8px;
+  background:#22c55e;
+  color:white;
+  font-size:16px
+}
+</style>
+</head>
+<body>
+
+<h2>🛒 Produk Kami</h2>
+
+<div class="card">
+<h3>VPN PREMIUM</h3>
+<p>Harga: Rp15.000 / 30 Hari</p>
+<button onclick="beli()">Beli via Telegram</button>
+</div>
+
+<script>
+function beli(){
+  window.location.href =
+  "https://t.me/Zipvpnag8_BOT_KAMU?start=order_vpn_15000";
+}
+</script>
+
+</body>
+</html>
